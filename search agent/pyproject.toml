@@ -12,6 +12,8 @@ dependencies = [
     "langchain>=1.7.1",
     "langchain-ollama>=1.2.0",
     "langchain-tavily>=0.2.18",
+    "langsmith>=0.18.5",
+    "pydantic>=2.14.4",
     "python-dotenv>=1.2.5",
     "tavily-python>=0.8.5",
 ]
