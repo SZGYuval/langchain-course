@@ -494,6 +494,8 @@ dependencies = [
     { name = "langchain" },
     { name = "langchain-ollama" },
     { name = "langchain-tavily" },
+    { name = "langsmith" },
+    { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "tavily-python" },
 ]
@@ -504,6 +506,8 @@ requires-dist = [
     { name = "langchain", specifier = ">=1.7.1" },
     { name = "langchain-ollama", specifier = ">=1.2.0" },
     { name = "langchain-tavily", specifier = ">=0.2.18" },
+    { name = "langsmith", specifier = ">=0.18.5" },
+    { name = "pydantic", specifier = ">=2.14.4" },
     { name = "python-dotenv", specifier = ">=1.2.5" },
     { name = "tavily-python", specifier = ">=0.8.5" },
 ]
